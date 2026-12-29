@@ -1,0 +1,12 @@
+# Data tambang dan hasil hitungan tidak diupload
+*.str
+*.dtm
+*.dxf
+*.csv
+*.xlsx
+kp_*/
+rancangan_*.md
+
+# Log Surpac dan cache Python
+*.log
+__pycache__/
